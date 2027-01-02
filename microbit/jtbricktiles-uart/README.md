@@ -1,6 +1,6 @@
-# jtBrickTiles micro:bit (UART) プログラム
+# jtBrickTiles micro:bit (jtUART) プログラム
 
-Scratchの拡張機能 **micro:bit (UART)** が、jtS3Hを通して動かすプログラムです。
+Scratchの拡張機能 **micro:bit (jtUART)** が、jtS3Hを通すか、ブラウザから直接Bluetoothでつないで動かすプログラムです。
 BluetoothのサービスはUARTだけを使います。
 
 ## micro:bitへの書き込み

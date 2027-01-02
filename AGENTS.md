@@ -22,7 +22,7 @@ MakeCodeは、一番上の `pxt.json` の `files`・`testFiles` に書いたフ�
   - 音の命令は、`useSounds` のブロックを置いたときだけ取り込まれる形を保ちます。
   - コンパイルできても、動作中にメモリーが足りず020で止まることがあります。V1の実機で確かめます。
 - V2専用の部品の印（`parts`）が付いた関数を直接使いません。V1に書き込むとき、MakeCodeが「互換性のないコード」の画面を出すためです。
-- 命令と返答の形式は、scratch-editorの `jtmicrobit/`・`scratch3_jtmicrobituart`、s3hとそろえます。やりとりの形を変えたときだけ `PROTOCOL_VERSION` の番号を上げます。
+- 命令と返答の形式は、scratch-editorの `jtmicrobit/`・`scratch3_jtmicrobit`、s3hとそろえます。やりとりの形を変えたときだけ `PROTOCOL_VERSION` の番号を上げます。
   命令の一覧は `microbit/jtbricktiles-uart/README.md` にあり、変えたときは一緒に直します。
 
 ## マージの前に
